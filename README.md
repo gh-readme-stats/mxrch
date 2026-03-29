@@ -3,8 +3,8 @@
 <br>
 <p> <img src="https://komarev.com/ghpvc/?username=mxrch&label=Profile%20views&color=blueviolet&style=flat" alt="mxrch" /></p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=mxrch&show_icons=true&hide_border=true&theme=radical" />
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=mxrch&api_domain=wakapi.dev&range=last_30_days&hide_border=true&theme=radical&custom_title=Coding%20stats%20(last%2030%20days)&layout=compact" />
+<img src="https://github-readme-stats.shion.dev/api?username=mxrch&show_icons=true&hide_border=true&theme=radical" />
+<img src="https://github-readme-stats.shion.dev/api/wakatime?username=mxrch&api_domain=wakapi.dev&range=last_30_days&hide_border=true&theme=radical&custom_title=Coding%20stats%20(last%2030%20days)&layout=compact" />
 
 I've always been passionate about computers and hacking.\
 So I upload my tools here, often related to computer security.
